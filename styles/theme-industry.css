@@ -1,0 +1,13 @@
+/* theme-industry.css */
+:root {
+  --primary:   #1c2532;
+  --accent:    #ef4444;
+  --bg:        #f1f5f9;
+  --text:      #0f172a;
+  --card-bg:   #ffffff;
+  --border:    #cbd5e1;
+  --hero-text: #ffffff;
+  --muted:     rgba(255,255,255,0.5);
+  --font-display: "IBM Plex Mono", serif;
+  --font-body:    "IBM Plex Sans", sans-serif;
+}

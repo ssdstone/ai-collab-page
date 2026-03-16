@@ -1,0 +1,13 @@
+/* theme-finance.css */
+:root {
+  --primary:   #0f3324;
+  --accent:    #d4a843;
+  --bg:        #f8f6f0;
+  --text:      #1c1c1c;
+  --card-bg:   #ffffff;
+  --border:    #c8b560;
+  --hero-text: #ffffff;
+  --muted:     rgba(255,255,255,0.5);
+  --font-display: "EB Garamond", serif;
+  --font-body:    "Noto Sans SC", sans-serif;
+}

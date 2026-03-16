@@ -1,0 +1,13 @@
+/* theme-legal.css */
+:root {
+  --primary:   #1a2744;
+  --accent:    #c9a84c;
+  --bg:        #f9f7f4;
+  --text:      #1a1a1a;
+  --card-bg:   #ffffff;
+  --border:    #d4c5a9;
+  --hero-text: #ffffff;
+  --muted:     rgba(255,255,255,0.55);
+  --font-display: "Noto Serif SC", serif;
+  --font-body:    "Noto Sans SC", sans-serif;
+}

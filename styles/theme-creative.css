@@ -1,0 +1,13 @@
+/* theme-creative.css */
+:root {
+  --primary:   #18181b;
+  --accent:    #db2777;
+  --bg:        #fafafa;
+  --text:      #18181b;
+  --card-bg:   #ffffff;
+  --border:    #f9a8d4;
+  --hero-text: #ffffff;
+  --muted:     rgba(255,255,255,0.55);
+  --font-display: "Syne", serif;
+  --font-body:    "DM Sans", sans-serif;
+}

@@ -1,0 +1,13 @@
+/* theme-edu.css */
+:root {
+  --primary:   #7c3aed;
+  --accent:    #ea580c;
+  --bg:        #fffbf5;
+  --text:      #1c1917;
+  --card-bg:   #ffffff;
+  --border:    #fed7aa;
+  --hero-text: #ffffff;
+  --muted:     rgba(255,255,255,0.6);
+  --font-display: "Nunito", serif;
+  --font-body:    "Noto Sans SC", sans-serif;
+}

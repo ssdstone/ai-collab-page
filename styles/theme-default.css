@@ -1,0 +1,13 @@
+/* theme-default.css */
+:root {
+  --primary:   #1e3a5f;
+  --accent:    #2563eb;
+  --bg:        #f8fafc;
+  --text:      #0f172a;
+  --card-bg:   #ffffff;
+  --border:    #e2e8f0;
+  --hero-text: #ffffff;
+  --muted:     rgba(255,255,255,0.55);
+  --font-display: "Noto Sans SC", serif;
+  --font-body:    "Noto Sans SC", sans-serif;
+}

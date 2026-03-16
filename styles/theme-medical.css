@@ -1,0 +1,13 @@
+/* theme-medical.css */
+:root {
+  --primary:   #0c4a6e;
+  --accent:    #0ea5e9;
+  --bg:        #f0fffe;
+  --text:      #0f172a;
+  --card-bg:   #ffffff;
+  --border:    #bae6fd;
+  --hero-text: #ffffff;
+  --muted:     rgba(255,255,255,0.6);
+  --font-display: "Noto Sans SC", serif;
+  --font-body:    "Noto Sans SC", sans-serif;
+}
